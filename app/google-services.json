@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "622936526472",
+    "project_id": "inter-edu-3a4d5",
+    "storage_bucket": "inter-edu-3a4d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622936526472:android:41bf93cb664b936e12993d",
+        "android_client_info": {
+          "package_name": "com.example.internedu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOLanLTtn1Z7r6_un58P5gzsQW0ogwpVA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
